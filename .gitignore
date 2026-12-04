@@ -1,0 +1,21 @@
+# Gizli API anahtarları ve ortam değişkenleri (ASLA GitHub'a gitmez)
+.env
+.env.*
+!.env.example
+kaggle.json
+*secret*.json
+*credentials*.json
+
+# Sanal ortam ve Python önbellekleri
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Çalıştırma çıktıları, indirilen veri setleri ve geçici önbellekler
+runs/
+.mpl_cache/
+*.log
+.DS_Store
+Thumbs.db
